@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- cdn在线引入VUE框架 -->
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.7.16/dist/vue.js"></script>
+</head>
+<body>
+    <div id="app">
+        <!-- 文本插值MustAche语法 -->
+        {{ message }}
+        <!-- v-html指令 -->
+        <div v-html="str"></div>
+        <!-- 3.动态绑定 v-bind绑定变量 -->
+        <div v-bind:title="title">块级元素</div>
+        <!-- 3.2v-bind可以简写为： -->
+        <div :title="title">块级元素</div>
+        <!-- 4.使用js表达式 -->
+        {{3>5?'Yes':'No'}}
+        {{message.split(',').reverse().join(',')}}
+        {{count}}
+        <!-- 5.事件绑定 -->
+        <button v-on:click="handler">按钮</button>
+        <!-- v-on 简写为@符号 -->
+        <button @click="handler">按钮</button>
+    </div>
+    <script>
+        // 创建Vue实例
+        new Vue({
+            el: "#app",
+
+            data: {
+                message: 'Hello, Vue!',
+                str: '<a href="https://www.baidu.com">百度</a>',
+                title: '我是鼠标悬浮到文字提示说明',
+                count: 0,
+            },
+            methods: {
+                handler() {
+                    this.count++;
+                }
+            },
+            // 计算属性 - 修正为对象形式
+            computed: {
+                reversedMessage: function() {
+                    // 计算属性可以基于响应式依赖返回一个响应式数据
+                    return this.message.split('').reverse().join('');
+                }
+            }
+        })
+    </script>
+</body>
+</html>

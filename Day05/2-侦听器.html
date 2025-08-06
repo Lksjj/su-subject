@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.7.16/dist/vue.js"></script>
+</head>
+<body>
+   <div id="app">
+    {{a}}--{{b}}---{{total}}
+    <input type="text" v-model.number="a">+ <input v-model.number="b" type="text">=<output>{{total}}</output>
+   </div>
+    <script>
+        new Vue({
+            el:"#app",
+            data: {
+                a:0,
+                b:0,
+                total:0
+            },
+            methods: {},
+            computed: {
+            },
+            //侦听器
+            watch: {
+                a(n,o){
+                    this.total=Number(n) + Number(this.b);
+                },
+                b(n,o){
+                    this.total=Number(n)+Number(this.a)
+                },
+            }
+        })
+    </script>
+</body>
+</html>

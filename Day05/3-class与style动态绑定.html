@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.7.16/dist/vue.js"></script>
+    <style>
+        .active{
+            background-color: pink;
+        }
+    </style>
+</head>
+<body>
+   <div id="app">
+    <!-- 动态绑定style -->
+        <div :style="styleObj">块级元素</div>
+        <!-- 动态绑定class -->
+         <p :class="{actve:isActive}">段落标签</p>
+   </div>
+    <script>
+        new Vue({
+            el:"#app",
+            data: {
+                 isActive:true,
+              styleObj:{
+                width:'100px',
+                height:'100px',
+                backgroundColor:'green',
+                color:'pink',
+              }
+            },
+            methods: {}
+            
+        })
+    </script>
+</body>
+</html>

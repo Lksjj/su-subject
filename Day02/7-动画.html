@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+            width: 100px;
+            height: 100px;
+            background-color: red;
+            /* 设置圆角边框 */
+            /* border-radius: 50%; */
+            /* 应用动画 */
+            /* 设置动画 */
+            animation-name: move;
+            /* 持续时间 */
+            animation-duration: 2s;
+            /* 动画速度曲线 */
+            animation-timing-function: linear;
+            /* 设置执行次数 number infinute 无限从次 */
+            animation-iteration-count: infinite;
+            /* 反向执行 */
+            animation-direction: alternate;
+        }
+
+        /* 定义动画关键帧 */
+        @keyframes move {
+
+            /* 只需要从动画开始和结束from开始to结束 *
+            需要中间过程0%开始*/
+            /* from {
+            
+                transform: translateX(0px);
+            }
+
+            to {
+                transform: translateX(200px);
+            } */
+             0%{
+                /* transform形变 平移 旋转 */
+                transform: translateX(0px) rotate(0deg);
+             }
+             25%{
+                transform:( 50px) rotate(90deg);
+                background-color: pink;
+                border-radius: 10px;
+             }
+             50%{
+                 transform:( 100px) rotate(180deg);
+                background-color: pink;
+                border-radius: 20px;
+             }
+            75%{
+                 transform:( 150px) rotate(270deg);
+                background-color: cyan;
+                border-radius: 35px;
+             }
+             100%{
+                 transform:( 200px) rotate(360deg);
+                background-color: orange;
+                border-radius: 50px;
+             }
+            }
+             @keyframes scale{
+                from{
+                    transform:none;
+                }
+                to{
+                    /*  */
+                    transform: scale(1.2);
+                }
+             }
+             img{
+                margin-top: 20px;
+                animation: scale .2s linear infinite alternate;
+             }
+
+        
+    </style>
+
+</head>
+
+<body>
+    <div></div>
+    <img width="150px" src="../Day01/音视频/1.webp" alt="">
+</body>
+<!-- 测试 -->
+</html> 

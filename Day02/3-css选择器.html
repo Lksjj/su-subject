@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 1,标签选择器 标签名（）
+        选取页面所有标签名为xxxx这一标签 */
+        div{
+            background-color: blue;
+        }
+        /* 2.id选择器 #id{}
+        选取id为XXXX的元素 */
+        #second{
+            background-color: purple;
+        }
+        /* 3.类选择器 .类名
+        选取页面中类名为XXX的个体 */
+        .first{
+            background-color: rgb(109, 7, 60);
+            color:aliceblue;
+        }
+    </style>
+</head>
+<body>
+    <!-- 标签通用属性
+     id唯一标识是一个标签 身份证
+     class 表示一类标签 类似人名
+     style 给标签设置样式
+     title 光标悬浮到文字提示说明 -->
+    <div class="first" title="我是第一个DIv">块级元素</div>
+    <div id="second">块级元素</div>
+    <div>块级元素</div>
+    <p class="first">段落标签</p>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <STYLE>
+        .parent {
+            width: 500px;
+            height: 400px;
+            /* 边框 width style color */
+            border: 1px solid red;
+            margin: 0 auto;
+            /* 
+        css布局方式：浮动 定位 弹性盒/伸缩盒
+        */
+            /* 给父元素设置display为flex 父元素为弹性盒 */
+            /* 子元素也为弹性盒 弹性元素沿主轴排列 */
+            display: flex;
+            /* 更改主轴排列方向 row 水平 colum 垂直 row-reverse反转 colum-reverse*/
+            /* flex-direction: row; */
+            /* 默认等比压缩不换行 
+            wrap 换行 onwrap 不换行*/
+            /* flex-wrap: wrap; */
+            /* 更改弹性元素在主轴对齐方式 */
+            justify-content: center;
+            /* 更改弹性元素在交叉轴 对齐方式*/
+            /* align-items: center; */
+
+
+        }
+
+        .child {
+            /* width: 100px; */
+            /* 将父容器分成三份各占一份 */
+            flex:1;
+            height: 60px;
+            color: white;
+        }
+        .second{
+            flex: 2;
+        }
+    </STYLE>
+</head>
+
+<body>
+    <div class="parent">
+        <div class="child" style="background-color: red;">弹性元素1</div>
+        <div class="child second" style="background-color: green;">弹性元素2</div>
+        <div class="child" style="background-color: blue;">弹性元素3</div>
+        <!-- <div class="child" style="background-color: red;">弹性元素1</div>
+        <div class="child" style="background-color: green;">弹性元素2</div>
+        <div class="child" style="background-color: blue;">弹性元素3</div> -->
+    </div>
+</body>
+
+</html>

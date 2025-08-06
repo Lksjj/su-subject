@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- 表单标签 action表单提交到服务器地址 -->
+    <form action="test.php" method="post">
+        <!-- 明文输入框 -->
+        用户：<input type="text">><br>
+        <!-- 暗文输入框 br标签强制换行 -->
+        密码: <input type="password"><br>
+        <!-- d单选按钮 -->
+        性别：
+        <label for="list">男：</label>
+        <input type="radio" name="gender" value="male" id="list">
+        <label>
+            女: <input type="radio" name="gender" value="female" id="list">
+        </label><br>
+        <!--复选框-->
+        爱好：
+        足球：<input type="checkbox" name="hobbies" id="football">
+        篮球：<input type="checkbox" name="hobbies" id="basketball">
+        游泳：<input type="checkbox" name="hobbies" id="swimming"><br>
+        <!-- 下拉框 -->
+        <select name="city">
+            <!-- 下拉选项 -->
+            <!-- 给下拉选项分组 -->
+            <optgroup label="三线">
+                <option value="lamzhou">兰</option>
+                <option value="tianshui">天水</option>
+                <option value="baiyin">白银</option>
+            </optgroup>
+            <optgroup label="一线">
+                <option value="lamzhou">上海</option>
+                <option value="tianshui">北京</option>
+                <option value="baiyin">广东</option>
+            </optgroup>
+
+        </select><br>
+        <!-- 多行文本框 -->
+         <textarea rows="50" cols="50" ></textarea>
+         <!-- 进度条 -->
+          <progress value="70" max="100"></progress>
+          <!-- 滑块 -->
+           <input type="range" min="0" step="1" max="10"><br>
+           <input type="datetime-local">
+           <!-- 日期选择 -->
+            <input type="date" >
+            <input type="color" >
+            <input type="button" value="提交">
+    </form>
+</body>
+
+</html>

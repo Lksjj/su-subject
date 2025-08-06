@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            height: 300px;
+            background-color:red;
+            text-align: center;
+            line-height: 300px;
+            color: aliceblue;
+            /* 过度  */
+            /* 过度属性 */
+            /* transition-property: font-size; */
+            /* 持续过度时长 */
+            /* transition-duration: 2s; */
+            /* 过度速度曲线 */
+            /* transition-timing-function: linear; */
+            transition: font-size 2s linear,background-color 2s linear,color 2s linear;
+        }
+        div:hover{
+            background-color: pink;
+            color:cyan;
+            font-size: 58px;
+        }
+        img{
+            transition: width 2s linear;
+        }
+        img :hover{
+            width: 300px;
+        }
+    </style>
+</head>
+<body>
+    <div>马嘉祺</div>
+    <div>马嘉祺</div>
+    <div>马嘉祺</div>
+    <img width="250px" src="../Day01/音视频/6.jpg" alt="">
+</body>
+</html>

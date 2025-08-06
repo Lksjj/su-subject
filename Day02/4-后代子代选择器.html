@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 4.后代选择器
+        使用空格隔开 表示选择到所有后代元素 */
+        .parent p{
+            background-color: red;
+        }
+        /* 5.子代选择器
+        使用>隔开 表示选择子元素 */
+        .parent>p{
+            background-color: blue;
+            color:aliceblue;
+        }
+        /* 普遍选择器 表示选中所有元素 */
+        *{
+            /* 外边距 */
+            margin: 0;
+            /* 内边距 */
+            padding: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <p>段落标签</p>
+        <p>段落标签</p>
+        <p>段落标签</p>
+        <p>段落标签</p>
+        <div>
+            <p>段落标签</p>
+            <p>段落标签</p>
+            <p>段落标签</p>
+            <p>段落标签</p>
+        </div>
+    </div>
+</body>
+</html>
